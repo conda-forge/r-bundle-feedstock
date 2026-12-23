@@ -3,7 +3,7 @@
 
 package:
   name: r-bundle
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f17c755c3ba261061481c011776ef9d86a603588b16c61857d6e13db4ae04f75
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
